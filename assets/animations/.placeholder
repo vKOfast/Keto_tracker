@@ -1,0 +1,11 @@
+{
+  "placeholder": "Carpeta para futuras animaciones Lottie. Los archivos JSON de Lottie deben ser colocados aquí.",
+  "note": "Para descargar animaciones, visita: https://lottiefiles.com/",
+  "supported_animations": [
+    "fitness.json - Animación para la pantalla home",
+    "fire.json - Animación para la racha (fuego)",
+    "healthy_food.json - Animación para recetas",
+    "workout.json - Animación para rutinas",
+    "success_check.json - Animación de éxito"
+  ]
+}
